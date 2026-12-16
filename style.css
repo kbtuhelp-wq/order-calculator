@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; background: #fdf6ec; margin: 0; padding: 32px; }
+.card { max-width: 480px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 24px; }
+h1 { font-size: 22px; color: #8a4b12; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #eee; }
+button { width: 32px; height: 32px; border-radius: 8px; border: 1px solid #ddd; background: #fff; cursor: pointer; }
+.totals p { margin: 6px 0; }
+.total { font-weight: 700; font-size: 18px; }
